@@ -42,11 +42,6 @@
   <h1>Diabetic Retinopathy Grader</h1>
   <p class="sub">Upload a retina photo and the model rates it on the 5-level diabetic retinopathy scale.</p>
 
-  <div class="card notice">
-    <b>Educational project only.</b> This is a university coursework demo (CMM704).
-    It is not a medical device and must not be used for diagnosis or treatment decisions.
-  </div>
-
   <div class="card">
     <label id="drop" for="file">
       <b>Click to choose a retina photo</b> or drop one here<br>
@@ -84,6 +79,7 @@
       Mild and moderate grades are the hardest for the model.
     </p>
     <p class="muted">The model runs in your browser with ONNX Runtime Web. The first photo can take several seconds.</p>
+    <p class="muted">Not a medical device. Do not use the result for diagnosis or treatment.</p>
   </div>
 </main>
 <script src="lib/ort.wasm.min.js"></script>
